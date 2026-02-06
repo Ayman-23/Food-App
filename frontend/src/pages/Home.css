@@ -1,0 +1,29 @@
+/* Main page styling */
+.home {
+    background-color: #fff0f5; /* soft lavender/pinkish backdrop */
+    min-height: 100vh;
+    padding: 40px;
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+  }
+  
+  .home h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    font-style: italic;
+    color: #d63384; /* a nice vibrant pink for Daizy */
+    margin-bottom: 40px;
+  }
+  
+  .food-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  /* Optional: for a subtle background pattern */
+  body {
+    background: #fff0f5;
+  }
+  
